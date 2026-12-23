@@ -1,0 +1,13 @@
+[PASS] TC01 valid deposit
+[PASS] TC02 valid withdrawal
+[PASS] TC03 valid transfer
+[PASS] TC04 overdraw rejected (edge)
+[PASS] TC05 withdraw exact balance (edge)
+[PASS] TC06 zero and negative amounts rejected (edge)
+[PASS] TC07 invalid account rejected (edge)
+[PASS] TC08 transfer to same account rejected (edge)
+[PASS] TC09 oversized amount rejected (edge)
+[PASS] TC10 8 threads x 1000 deposits, no lost update
+[PASS] TC11 opposite transfers: no deadlock, money conserved
+
+11 passed, 0 failed

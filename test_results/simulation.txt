@@ -1,0 +1,14 @@
+Customer threads : 10
+Transactions     : 200 (193 ok, 7 rejected)
+Opening total    : Rs.50000
+Deposited        : Rs.99391
+Withdrawn        : Rs.92772
+Expected total   : Rs.56619
+Actual total     : Rs.56619
+RESULT: CONSISTENT (no money lost or created)
+  Account A0 : Rs.14774
+  Account A1 : Rs.14891
+  Account A2 : Rs.17175
+  Account A3 : Rs.5466
+  Account A4 : Rs.4313
+Log written to transactions.log

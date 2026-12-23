@@ -1,0 +1,15 @@
+Opening balance Rs.1000, two threads each withdraw Rs.800
+
+WITHOUT mutex (deliberately unsafe):
+  Thread 2: check passed (balance=1000)
+  Thread 1: check passed (balance=1000)
+  Thread 1: withdrew Rs.800
+  Thread 2: withdrew Rs.800
+  Final balance: Rs.-600
+
+WITH mutex:
+  Thread 2: check passed (balance=1000)
+  Thread 2: withdrew Rs.800
+  Thread 1: rejected (balance=200)
+  Final balance: Rs.200
+
