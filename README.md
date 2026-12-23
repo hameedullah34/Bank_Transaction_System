@@ -33,10 +33,3 @@ account, deadlock-free transfers and a timestamped transaction log.
     docs/          design document, report, diagrams
     test_results/  captured output (setup.sh overwrites it with yours)
     VIVA_PREP.md   study notes (do not submit)
-
-## Before submitting
-
-- Fill in section, instructor and date in both documents.
-- Replace the screenshot placeholders in the report with your own.
-- Export both documents to PDF if your instructor asks for PDF.
-- Push to GitHub or upload to the LMS, whichever is required.
